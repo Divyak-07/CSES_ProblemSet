@@ -1,0 +1,1 @@
+{"name":"Local: Coin_Combinations_1","url":"c:\\Users\\DELL\\OneDrive\\Desktop\\CSES_ProblemSet\\DP\\Coin_Combinations_1.cpp","tests":[{"id":1761485926625,"input":"3 9\n2 3 5","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\DELL\\OneDrive\\Desktop\\CSES_ProblemSet\\DP\\Coin_Combinations_1.cpp","group":"local","local":true}
